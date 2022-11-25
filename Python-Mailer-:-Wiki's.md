@@ -12,3 +12,10 @@ $ python -m smtpd -c DebuggingServer -n localhost:1025
 <br>
 After you setup the smtp sever you is done, for os , time ,datetime is automatically downloaded when you start the python from the first time.
 <br><br>
+
+# How To Run
+To run the program you can use the prompt or just click the start button if you use code editor, <br>
+im using **VISUAL STUDIO CODE** and i use `CTRL + J` to open the prompt, then type
+```yml
+py project.py
+```
